@@ -1,6 +1,3 @@
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 ﻿# 🏛️ E-VİZÖR Pro: Otonom Finansal Gözlem & Denetim Protokolü
 
 ![E-VİZÖR Pro Hero](./evizor_hero.png)
